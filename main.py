@@ -5,6 +5,8 @@ old enough to be archaeology, and a clock still living in yesterday.
 Production has none of those crutches, so the punchline lands on the
 worst possible witness at the worst possible hour. The line itself is
 kept verbatim below; OUTPUT_DIR only changes where it is written.
+Craft note: the precise 3:07 a.m. timestamp makes the demo feel witnessed,
+not hypothetical, which sharpens the embarrassment without adding length.
 """
 import os
 
